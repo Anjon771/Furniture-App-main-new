@@ -1,8 +1,20 @@
-# Furniture-App
+# It Was Smaller
 
-Built a react-native 2-page app, based off of a dribble design. Using react-native.
+Big furniture for small doors. It works on phones and computers.
 
-<div>
-<img src='./assets/images/capture-1.jpg' style='width: 300px' />
-<img src='./assets/images/capture-2.jpg' style='width: 300px' />
-</div>
+Redesigned by [Anjon](https://github.com/Anjon771).
+
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on Furniture-App, a React Native app. The page, styles and scripts were rewritten; the pictures were drawn for this version. The original source is kept in `react-native-app/`.
